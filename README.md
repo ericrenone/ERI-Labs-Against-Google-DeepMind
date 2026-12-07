@@ -2,9 +2,13 @@
 
 **Sixteen coordination claims, stated February–October 2026, tested by *AI Agents Can Self-Govern* (arXiv 2612.07908, December 4): what ERI said first, what the hundred-agent swarm did, and how much of it held**
 
-https://arxiv.org/abs/2612.07908
-https://github.com/ericrenone/THE-CONVERGENCE-RECORD
-https://github.com/ericrenone/ERI-Labs-Coordination-Claims
+---
+
+- https://arxiv.org/abs/2612.07908
+- https://github.com/ericrenone/THE-CONVERGENCE-RECORD
+- https://github.com/ericrenone/ERI-Labs-Coordination-Claims
+
+---
 
 Eric Ren · ERI Labs · Jersey City, NJ · Compiled December 7, 2026
 
